@@ -4,7 +4,7 @@ import express from "express";
 
 // [SPRINT 04 - HERDADO] -
 // Módulo que lê e grava as mensagens em arquivo JSON.
-import { lerMensagens, salvarMensagens } from "../store.js";
+import { lerMensagens, salvarMensagens } from "./store.js";
 
 
 const app = express();
